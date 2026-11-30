@@ -1,0 +1,6 @@
+{
+  "name": "WEBVERSE",
+  "description": "One Universe. Every Website. Real Engineering. Universal website engineering platform with 60 category blueprints, shared business engines, and a schema-driven Website Studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
